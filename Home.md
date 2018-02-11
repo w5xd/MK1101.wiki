@@ -72,7 +72,7 @@ mate with the same connectors.
 The MK-1101 and MK-1102 jacks have the same pinout as the original 
 MK-1100, and, except for substituting the micro-USB for the 9 pin D, and the
 requirement for positive polarity on the 12VDC center pin,
-the <a href="ToDo CablingAndSetup.htm">instructions for connecting the MK-1101 and MK-1102</a> are identical to the 
+the <a href="Connections">instructions for connecting the MK-1101 and MK-1102</a> are identical to the 
 <a href='http://www.writelog.com/support2/w5xd-multikeyer#Connections'>instructions for the original model</a>.
 
 
