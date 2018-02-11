@@ -77,7 +77,7 @@ the <a href="Connections">instructions for connecting the MK-1101 and MK-1102</a
 
 
 <h2 id='Construction'>Construction</h2>
-<a href="ToDo construction.htm">Parts lists and complete instructions for building both the MK-1101 and MK-1102</a>.
+<a href="Construction">Parts lists and complete instructions for building both the MK-1101 and MK-1102</a>.
 <h2>Schematics</h2>
 <p><a href='ToDo Schematic-p1.pdf'>MK-1101 and MK-1102 main board</a></p>
 <p><a href='ToDo Schematic-p2.pdf'>MK-1102 aux board</a></p>
