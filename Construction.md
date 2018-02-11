@@ -8,7 +8,7 @@ One less common tool is required:
 </ul>
 <h2>Parts lists</h2>
 <p><a href='http://www.digikey.com/short/qjfpb5'>Digikey shared cart for MK-1101 parts.</a> The
-same parts list in [PDF format](MK1101-parts.pdf "MK1101 parts list PDF").</p>
+same parts list in [PDF format](MK1101-parts.pdf).</p>
 <p><a href='http://www.digikey.com/short/qjfz3p'>Digikey shared cart for MK-1102 parts.</a> The
 same parts list in <a href='MK1102-parts.pdf'>PDF format</a>. This MK-1102 list is the
 complete list of parts for the MK-1102, including those in common with the MK-1101.</p>
