@@ -48,8 +48,8 @@ cables for each conductor between the USB-serial device and the Arduino,
 so I omit the VCC connection for debugging.</p>
 <h2>Printed Circuits</h2>
 These two layouts are for http://expresspcb.com's software.
-<p><a href='ArduinoMK1100-headers.rrb'>Main board</a> for both MK-1101 and MK-1102</p>
-<p><a href='ArduinoMK1100-headers-2a.rrb'>Aux board</a> for MK-1102</p>
+<p><a href='/w5xd/MK1101/blob/master/ArduinoMK1100-headers.rrb'>Main board</a> for both MK-1101 and MK-1102</p>
+<p><a href='/w5xd/MK1101/blob/master/ArduinoMK1100-headers-2a.rrb'>Aux board</a> for MK-1102</p>
 
 <h2>Prep the MK-1101 Main circuit board</h2>
 <p>The least expensive ExpressPCB fabrication option delivers a
@@ -155,7 +155,7 @@ Note that programming the Arduino Pro Mini is done with the breakout board REMOV
 MK-1101 (or MK-1102.) Simultaneous connection of USB power to both the Arduino programming
 header and the Adafruit micro-USB must <i>never</i> happen.
 <p>Download and install the <a href='http://www.arduino.cc/en/Guide/Windows'>Arduino IDE</a>.</p>
-<p>Download the <a href='MK1101.ino'>firmware</a>. If your browser displays
+<p>Download the <a href='/w5xd/MK1101/blob/master/MK1101.ino'>firmware</a>. If your browser displays
 rather than downloads
 the firmware on a left mouse click, then use right mouse instead
 and find a menu entry that saves a copy of the file on your PC.</p>
@@ -164,7 +164,8 @@ menu as highlighted here.</p>
 <p><img src='IDE-screen.png' alt='IDE-screen.png'/></p>
 <p>The Board is the "Arduino Pro or Pro Mini" and the Processor is the "ATmega328 (5V, 16MHz).</p>
 <p>In the Sketch Menu, choose "Verify/Compile".</p>
-<p>With the USB to serial programming header connected (labeled as USB UART 5V in the <a href='MK1101-parts.pdf'>parts list</a>)
+<p>With the USB to serial programming header connected (labeled as USB UART 5V in the 
+<a href='/w5xd/MK1101/blob/master/pdf/MK1101-parts.pdf'>parts list</a>)
 choose the Sketch Menu/Upload.
 </p>
 <h2>Prep the enclosure</h2>
@@ -173,7 +174,7 @@ get the provided machine screws to thread into the holes without removing the pa
 paint removal is the matching tap. The box has 16 threaded holes to clear. (Really, 16? Yes, the front panel has 4 threaded
 holes to capture its four screws that then thread into 4 more holes in the main box. The back panel is identical to the
 front, for a total of 16 holes.) Allocate about half an hour to clearing the paint from the holes.</p>
-<p>The enclosure front and back panels are drilled using <a href='MK1101-drilling-template.pdf'>these templates</a>.
+<p>The enclosure front and back panels are drilled using <a href='/w5xd/MK1101/blob/master/pdf/MK1101-drilling-template.pdf'>these templates</a>.
 Print the page on a printer. Be sure to use "Print Actual Size" and disable any "Scale to Fit" option when 
 printing! The template printout has templates for both the MK-1101 and MK-1102. Cut out the front panel
 and back panel templates for the variant you are building, taking care to 
@@ -231,7 +232,7 @@ used a hand drill and had to enlarge to 17/64" to get all the jacks through thei
 <p align='center'><img src='MK1102-FrontPanelTemplate.jpg' alt='TODO-MK1102-FrontPanelTemplate.jpg'/></p>
 The MK-1102 front panel has the same set of holes, but on a different vertical centerline, as the MK-1101.
 <h3>Silk screens</h3>
-I sent <a href='MK1101-lettering.pdf'>this PDF file</a> to <a href='http://CustomRubOnTransfers.com'>http://CustomRubOnTransfers.com</a> and
+I sent <a href='/w5xd/MK1101/blob/master/pdf/MK1101-lettering.pdf'>this PDF file</a> to <a href='http://CustomRubOnTransfers.com'>http://CustomRubOnTransfers.com</a> and
 specified the Stock Color "Process Blue C".
 <h2>Checkout</h2>
 <p>Read the <a href='https://learn.adafruit.com/adafruit-ft232h-breakout/serial-uart'>Adafruit documentation</a>
