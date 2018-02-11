@@ -82,5 +82,5 @@ the <a href="Connections">instructions for connecting the MK-1101 and MK-1102</a
 <p><a href='ToDo Schematic-p1.pdf'>MK-1101 and MK-1102 main board</a></p>
 <p><a href='ToDo Schematic-p2.pdf'>MK-1102 aux board</a></p>
 <h2>Test Fixture</h2>
-If you're going to build more than one of these, this <a href="ToDo testfixture.htm">Test Fixture</a> 
+If you're going to build more than one of these, this <a href="TestFixture">Test Fixture</a> 
 simplifies the checkout.
