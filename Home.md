@@ -79,8 +79,8 @@ the <a href="Connections">instructions for connecting the MK-1101 and MK-1102</a
 <h2 id='Construction'>Construction</h2>
 <a href="Construction">Parts lists and complete instructions for building both the MK-1101 and MK-1102</a>.
 <h2>Schematics</h2>
-<p><a href='href='/w5xd/MK1101/blob/master/pdf/Schematic-p1.pdf'>MK-1101 and MK-1102 main board</a></p>
-<p><a href='href='/w5xd/MK1101/blob/master/pdf/Schematic-p2.pdf'>MK-1102 aux board</a></p>
+<p><a href='/w5xd/MK1101/blob/master/pdf/Schematic-p1.pdf'>MK-1101 and MK-1102 main board</a></p>
+<p><a href='/w5xd/MK1101/blob/master/pdf/Schematic-p2.pdf'>MK-1102 aux board</a></p>
 <h2>Test Fixture</h2>
 If you're going to build more than one of these, this <a href="TestFixture">Test Fixture</a> 
 simplifies the checkout.
