@@ -285,7 +285,7 @@ The MK-1102 enclosure manufacturer's photo.
     <li>
     One hole for the L/R switch: 13/64"
     <li>
-    One 7mm hole all the way through for the speed pot, plus a 1/16" diameter divot
+    One 7mm hole all the way through for the speed pot, plus a 3/32" diameter divot
         to drill to only 1mm depth for its locking pin.
 </ul>
 <h3>MK-1102 back panel</h3>
@@ -309,6 +309,7 @@ The MK-1102 enclosure manufacturer's photo.
     7mm hole for the 12VDC power connector is marked. I enlarged mine to 3/8". Also, the ridge
     next to the power connector hole must be removed as shown here:
     <p align='center'><img src='MK1102-Backpanel-holes.jpg' alt'MK1102-Backpanel-holes.jpg' /></p>
+    I used diagonal cutters to snip the aluminum.
 </ul>
 <h3>MK-1102 front panel</h3>
 The MK-1102 front panel has the same set of holes, but on a different vertical centerline, as the MK-1101.
