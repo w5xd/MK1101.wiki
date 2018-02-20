@@ -218,7 +218,7 @@ stereo jack. 1/4"
 		to drill to only 1mm depth for its locking pin.
 </ul>
 <h3>MK-1102 back panel</h3>
-<p align='center'><img src='MK1102-Templates.gif' alt='MK1102-Templates.gif'/></p>
+<p align='center'><img src='MK1102-Templates.png' alt='MK1102-Templates.png'/></p>
 <ul>
 	<li>5 holes in one row for the
 stereo jacks. A 1/4" hole will pass the jack, but I
