@@ -218,7 +218,7 @@ stereo jack. 1/4"
 		to drill to only 1mm depth for its locking pin.
 </ul>
 <h3>MK-1102 back panel</h3>
-<p align='center'><img src='MK1102-BackPanelTemplate.jpg' alt='TODO-MK1102-BackPanelTemplate.jpg'/></p>
+<p align='center'><img src='MK1102-Templates.gif' alt='MK1102-Templates.gif'/></p>
 <ul>
 	<li>5 holes in one row for the
 stereo jacks. A 1/4" hole will pass the jack, but I
@@ -229,7 +229,6 @@ used a hand drill and had to enlarge to 17/64" to get all the jacks through thei
 		<li>7mm hole for the 12VDC power connector.
 </ul>
 <h3>MK-1102 front panel</h3>
-<p align='center'><img src='MK1102-FrontPanelTemplate.jpg' alt='TODO-MK1102-FrontPanelTemplate.jpg'/></p>
 The MK-1102 front panel has the same set of holes, but on a different vertical centerline, as the MK-1101.
 <h3>Silk screens</h3>
 I sent <a href='/w5xd/MK1101/blob/master/pdf/MK1101-lettering.pdf'>this PDF file</a> to <a href='http://CustomRubOnTransfers.com'>http://CustomRubOnTransfers.com</a> and
