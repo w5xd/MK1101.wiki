@@ -306,7 +306,9 @@ The MK-1102 enclosure manufacturer's photo.
     Slot for the micro-USB. I drilled 3/16" and used a file to widen it until the
         micro-USB connector could be inserted.
     <li>
-    7mm hole for the 12VDC power connector.
+    7mm hole for the 12VDC power connector is marked. I enlarged mine to 3/8". Also, the ridge
+    next to the power connector hole must be removed as shown here:
+    <p align='center'><img src='MK1102-Backpanel-holes.jpg' alt'MK1102-Backpanel-holes.jpg' /></p>
 </ul>
 <h3>MK-1102 front panel</h3>
 The MK-1102 front panel has the same set of holes, but on a different vertical centerline, as the MK-1101.
