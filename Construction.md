@@ -199,7 +199,8 @@ each other.</p>
 the hole with a small drill first, all the way through, with the one exception. The
 divot for the potentiometer locking pin is <i>not </i>drilled through.</p>
 <h3>MK-1101 back panel</h3>
-<p align='center'><img src='MK1101-BackPanelTemplate.jpg' alt='TODO-MK1101-BackPanelTemplate.jpg'/>
+<p >The templates are to be placed on the <i>inside</i> of the enclosure panels. Drill pilot holes from the
+inside out. See the photo for the MK-1102, below.
 </p>
 <ul>
 <li>There are 5 holes for the stereo jacks. A 1/4" hole will pass the jack, but, having used a hand drill to
@@ -209,7 +210,6 @@ divot for the potentiometer locking pin is <i>not </i>drilled through.</p>
 
 </ul>
 <h3>MK-1101 front panel</h3>
-<p align='center'><img src='MK1101-FrontPanelTemplate.jpg' alt='TODO-MK1101-FrontPanelTemplate.jpg'/></p>
 <ul>
 	<li>One hole for the paddle input
 stereo jack. 1/4"
@@ -218,6 +218,8 @@ stereo jack. 1/4"
 		to drill to only 1mm depth for its locking pin.
 </ul>
 <h3>MK-1102 back panel</h3>
+<p>The drilling templates are to be used from the <i>inside</i> surface of the 
+enclosure panels. Drill the pilot holes from the inside out.</p>
 <p align='center'><img src='MK1102-Templates.png' alt='MK1102-Templates.png'/></p>
 <ul>
 	<li>5 holes in one row for the
