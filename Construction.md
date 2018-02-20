@@ -262,7 +262,7 @@ The MK-1102 enclosure manufacturer's photo.
     divot for the potentiometer locking pin is <i>not </i>drilled through.
 </p>
 <p>The two PCBs in the MK-1102 are mounted back-to-back.</p>
-<p align="center"><img width="33%" src="MK1102-open.jpg" alt="MK1102-open.jpg"/></p>
+<p align="center"><img width="66%" src="MK1102-open.jpg" alt="MK1102-open.jpg"/></p>
 <h3>MK-1101 back panel</h3>
 <p>
     The templates are to be placed on the <i>inside</i> of the enclosure panels. Drill pilot holes from the
