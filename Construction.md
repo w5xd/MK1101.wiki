@@ -213,7 +213,7 @@ inside out. See the photo for the MK-1102, below. The 7mm holes can be drilled w
 <ul>
 	<li>One hole for the paddle input
 stereo jack. 1/4"
-<li>One hole for the L/R switch: 3/16"
+<li>One hole for the L/R switch: 13/64"
 	<li>One 7mm hole all the way through for the speed pot, plus a 1/16" diameter divot
 		to drill to only 1mm depth for its locking pin.
 </ul>
