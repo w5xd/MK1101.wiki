@@ -200,7 +200,7 @@ the hole with a small drill first, all the way through, with the one exception. 
 divot for the potentiometer locking pin is <i>not </i>drilled through.</p>
 <h3>MK-1101 back panel</h3>
 <p >The templates are to be placed on the <i>inside</i> of the enclosure panels. Drill pilot holes from the
-inside out. See the photo for the MK-1102, below.
+inside out. See the photo for the MK-1102, below. The 7mm holes can be drilled with a 9/32" bit.
 </p>
 <ul>
 <li>There are 5 holes for the stereo jacks. A 1/4" hole will pass the jack, but, having used a hand drill to
