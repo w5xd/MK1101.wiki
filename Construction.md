@@ -192,6 +192,10 @@ the surface mount parts to connectors that humans can solder by hand.
 </ol>
 <p>The buzzer has a lead marked + that must be installed in the correspondingly marked PCB hole.</p>
 <p>The 7805 regulator has to be bent over towards the crowbar diode to clear the enclosure.</p>
+<p align='center'><img alt='MK1101-main.jpg' src='MK1101-main.jpg'/></p>
+<p align='center'>Assembled main board for MK1101. </p>
+<p align='center'><img alt='MK1102-main.jpg' src='MK1102-main.jpg'/></p>
+<p align='center'>Assembled main board for MK1102.</p>
 <h2>Loading the Arduino Firmware</h2>
 Note that programming the Arduino Pro Mini is done with the breakout board REMOVED from the
 MK-1101 (or MK-1102.) Simultaneous connection of USB power to both the Arduino programming
