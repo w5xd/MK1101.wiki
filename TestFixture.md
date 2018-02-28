@@ -10,3 +10,5 @@ header. (Note that the Adafruit USB and the Arduino programming header must
 <i>never</i> be simultaneously connected to VCC.)
 The "selfTest" command invokes the test. Read the source code ino file for more details.</p>
 <p><a href='/w5xd/MK1101/blob/master/pdf/Schematic-p3.pdf'>Test fixture schematic</a></p>
+<p>The TestFixture is designed to be used with the selfTest command built
+into the firmware. See <a href='/w5xd/MK1101/blob/master/MK1101.ino'>MK1101.ino</a>.</p>
