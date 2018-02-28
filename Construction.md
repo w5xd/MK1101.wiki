@@ -196,6 +196,8 @@ the surface mount parts to connectors that humans can solder by hand.
 <p align='center'>Assembled main board for MK1101. </p>
 <p align='center'><img alt='MK1102-main.jpg' src='MK1102-main.jpg'/></p>
 <p align='center'>Assembled main board for MK1102.</p>
+<p align='center'><img alt='MK1102-aux.jpg' src='MK1102-aux.jpg'/></p>
+<p align='center'>Assembled aux board for MK1102.</p>
 <h2>Loading the Arduino Firmware</h2>
 Note that programming the Arduino Pro Mini is done with the breakout board REMOVED from the
 MK-1101 (or MK-1102.) Simultaneous connection of USB power to both the Arduino programming
