@@ -219,9 +219,9 @@ header and the Adafruit micro-USB must
 </p>
 <h2>Prep the enclosure</h2>
 <p>
-    The tapping tool is required because the specified Bud enclosures come with threads that have been painted. We were unable to
-    get the provided machine screws to thread into the holes without removing the paint, and the tool of choice for
-    paint removal is the matching tap. The box has 16 threaded holes to clear. (Really, 16? Yes, the front panel has 4 threaded
+    The specified Bud enclosures come with threads that have been painted. I was unable to
+    get the provided machine screws to thread into the holes without removing the paint, and the tool I chose for
+    paint removal is the matching tap in the parts list. The box has 16 threaded holes to clear. (Really, 16? Yes, the front panel has 4 threaded
     holes to capture its four screws that then thread into 4 more holes in the main box. The back panel is identical to the
     front, for a total of 16 holes.) Allocate about half an hour to clearing the paint from the holes.
 </p>
