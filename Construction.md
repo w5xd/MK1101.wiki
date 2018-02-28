@@ -61,8 +61,8 @@ and one FTDI breakout board.
 </p>
 <h2>Printed Circuits</h2>
 These two layouts are for http://expresspcb.com's software.
-<p><a href='/w5xd/MK1101/blob/master/ArduinoMK1100-headers.rrb'>Main board</a> for both MK-1101 and MK-1102</p>
-<p><a href='/w5xd/MK1101/blob/master/ArduinoMK1100-headers-2a.rrb'>Aux board</a> for MK-1102</p>
+<p><a href='/w5xd/MK1101/blob/master/MK1101-main.rrb'>Main board</a> for both MK-1101 and MK-1102</p>
+<p><a href='/w5xd/MK1101/blob/master/MK1102-aux.rrb'>Aux board</a> for MK-1102</p>
 
 <h2>Prep the MK-1101 Main circuit board</h2>
 <p>
