@@ -15,7 +15,7 @@ have adequate specifications for the MK-1100, but USB to Serial dongles generall
 not. </p>
 <p>Here are redesigns that resolve both those issues.</p>
 <p align='center'><img src='MK1100-MK1101-MK1102.jpg' alt='MK1100-MK1101-MK1102.jpg'/></p>
-The MK1101 (Before application of dry transfers) front left, MK1102 back left, and original MK1100, right. 
+The MK1101 (back side, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. 
 <p>
 These updated devices duplicate the 
 functionality of the MK-1100, plug into your PC using USB, 
