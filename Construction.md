@@ -319,7 +319,7 @@ The MK-1102 enclosure manufacturer's photo.
 </ul>
 <h3>MK-1102 front panel</h3>
 The MK-1102 front panel has the same set of holes, but on a different vertical centerline, as the MK-1101.
-<h3>Silk screens</h3>
+<h3>Front and Back Panel Lettering</h3>
 I sent
 <a href='/w5xd/MK1101/blob/master/pdf/MK1101-lettering.pdf'>this PDF file</a> to
 <a href='http://CustomRubOnTransfers.com'>http://CustomRubOnTransfers.com</a> and
