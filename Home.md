@@ -15,7 +15,7 @@ have adequate specifications for the MK-1100, but USB to Serial dongles generall
 not. </p>
 <p>Here are redesigns that resolve both those issues.</p>
 <p align='center'><img src='MK1100-MK1101-MK1102.jpg' alt='MK1100-MK1101-MK1102.jpg'/></p>
-The MK1101 (back side, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. 
+<p align='center'>The MK1101 (back side, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. </p>
 <p>
 These updated devices duplicate the 
 functionality of the MK-1100, plug into your PC using USB, 
@@ -28,7 +28,7 @@ A complete parts list is provided <a href="#Construction">below</a>, including c
 with drilling templates for them. Printed circuit layouts
 are published here in the format supported by <a href='http://expresspcb.com'>http://expresspcb.com</a>. The necessary
 firmware
-is also published here.</p>
+is also published <a href='/w5xd/MK1101/blob/master/MK1101.ino'>here</a>.</p>
 <p>This design has two variations that can be built. The MK-1101 has the essential features 
 for SO2R in the smallest package. The MK-1102
  adds the full implementation 
