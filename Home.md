@@ -14,8 +14,8 @@ requirement for low latency
 have adequate specifications for the MK-1100, but USB to Serial dongles generally do
 not. </p>
 <p>Here are redesigns that resolve both those issues.</p>
-<p align='center'><img src='ToDo All3PhotoFront.jpg' alt='TODO-All3PhotoFront.jpg'/></p>
-<p align='center'><img src='ToDo All3PhotoBack.jpg' alt='TODO-All3PhotoBack.jpg'/></p>
+<p align='center'><img src='MK1100-MK1101-MK1102.jpg' alt='MK1100-MK1101-MK1102.jpg'/></p>
+The MK1101 (Before application of dry transfers) front left, MK1102 back left, and original MK1100, right. 
 <p>
 These updated devices duplicate the 
 functionality of the MK-1100, plug into your PC using USB, 
