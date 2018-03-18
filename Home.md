@@ -19,7 +19,10 @@ not. </p>
 <p>
 These updated devices duplicate the 
 functionality of the MK-1100, plug into your PC using USB, 
-and can be built in quantity one using parts readily available in 2018.
+and can be built in quantity one using parts readily available in 2018. </p>
+<p align='center'><img src='MK1102-front.jpg' alt='MK1102-front.jpg'/></p>
+<p align='center'><img src='MK1102-front.jpg' alt='MK1102-front.jpg'/></p>
+<p>
 With minor exceptions detailed below, they are 
 software compatible with all versions
 of WriteLog back to version 10.10, and pin-out compatible with the original MK-1100.
