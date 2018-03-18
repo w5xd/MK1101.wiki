@@ -256,7 +256,8 @@ The MK-1102 enclosure manufacturer's photo.
 </p>
 <p>
     The dashed lines in the template are center lines and do not correspond to any features
-    to drill, nor to any features on the undrilled panel. Look carefully at the two panels provided with the enclosure. They are identical to each other,
+    to drill, nor to any features on the undrilled panel. Look carefully at the two panels provided with the 
+    enclosure. They are identical to each other,
     so either can be used for front or back, but they are <i>not</i> symmetrical up versus down.
     The slight cutout on the longer side of each panel designates its down direction. This goes
     for both the MK-1101 an MK-1102, even though the two devices have different size panels from
@@ -319,6 +320,13 @@ The MK-1102 enclosure manufacturer's photo.
 </ul>
 <h3>MK-1102 front panel</h3>
 The MK-1102 front panel has the same set of holes, but on a different vertical centerline, as the MK-1101.
+<h3>Notches for the ribbon cables.</h3>
+Both the MK-1101 and MK-1102 support an RS-232 COM port on a ribbon cable. The 9 pin D
+is not panel mounted but dangles on the end of a ribbon cable. A notch must be 
+cut in the enclosure along its top back side to prevent crimping the ribbon cable where it exits.
+<p align='center'><img src='Notches.jpg' alt='Notches.jpg'/></p>
+<p>The MK1102 adds two more ribbon cables for the LPT port outputs. These notches are
+on the bottom back side of the enclosure. </p>
 <h3>Front and Back Panel Lettering</h3>
 I sent
 <a href='/w5xd/MK1101/blob/master/pdf/MK1101-lettering.pdf'>this PDF file</a> to
