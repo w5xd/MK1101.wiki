@@ -14,7 +14,7 @@ One less common tool is required:
     same parts list in <a href='/w5xd/MK1101/blob/master/pdf/MK1101-parts.pdf'>PDF format</a>.
 </p>
 <p>
-    <a href='http://www.digikey.com/short/qjfz3p'>Digikey shared cart for MK-1102 parts.</a> The
+    <a href='http://www.digikey.com/short/jpwpb2'>Digikey shared cart for MK-1102 parts.</a> The
     same parts list in <a href='/w5xd/MK1101/blob/master/pdf/MK1102-parts.pdf'>PDF format</a>. This MK-1102 list is the
     complete list of parts for the MK-1102, including those in common with the MK-1101.
 </p>
