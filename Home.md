@@ -27,7 +27,7 @@ With minor exceptions detailed below, they are
 software compatible with all versions
 of WriteLog back to version 10.10, and pin-out compatible with the original MK-1100.
 The new parts are smaller, so you get a smaller footprint at your operating position.
-A complete parts list is provided <a href="#Construction">below</a>, including commercially manufactured enclosures, along
+A complete parts list is provided <a href="#Construction-MK1101-1102">below</a>, including commercially manufactured enclosures, along
 with drilling templates for them. Printed circuit layouts
 are published here in the format supported by <a href='http://expresspcb.com'>http://expresspcb.com</a>. The necessary
 firmware
@@ -75,12 +75,12 @@ mate with the same connectors.
 The MK-1101 and MK-1102 jacks have the same pinout as the original 
 MK-1100, and, except for substituting the micro-USB for the 9 pin D, and the
 requirement for positive polarity on the 12VDC center pin,
-the <a href="Connections">instructions for connecting the MK-1101 and MK-1102</a> are identical to the 
+the <a href="Connections">instructions for connecting the MK-1101 through MK-1104</a> are identical to the 
 <a href='http://www.writelog.com/support2/w5xd-multikeyer#Connections'>instructions for the original model</a>.
 
 
 <h2 id='Construction'>Construction</h2>
-<a href="Construction">Parts lists and complete instructions for building both the MK-1101 and MK-1102</a>.
+<a href="Construction-MK1101-1102">Parts lists and complete instructions for building both the MK-1101 and MK-1102</a>.
 <h2>Schematics</h2>
 <p><a href='/w5xd/MK1101/blob/master/pdf/Schematic-p1.pdf'>MK-1101 and MK-1102 main board</a></p>
 <p><a href='/w5xd/MK1101/blob/master/pdf/Schematic-p2.pdf'>MK-1102 aux board</a></p>
