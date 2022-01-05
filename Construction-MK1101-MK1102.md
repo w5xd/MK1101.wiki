@@ -1,3 +1,5 @@
+This page is for the MK-1101 and MK-1102 which are housed in aluminum enclosures
+manufactured by Bud.
 <h1>Construction Details</h1>
 <p>
     Building either device requires some experience soldering and drilling.
