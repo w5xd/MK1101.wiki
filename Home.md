@@ -16,6 +16,7 @@ not. </p>
 <p>Here are redesigns that resolve both those issues.</p>
 <p align='center'><img src='MK1100-MK1101-MK1102.jpg' alt='MK1100-MK1101-MK1102.jpg'/></p>
 <p align='center'>The MK1101 (back panel, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. </p>
+<p>The MK-1103 and MK-1104 are the newest designs using SMD parts and 3D printed enclosures:</p>
 <p align='center'><img src='MK1103 and MK1104.JPG' alt='MK1103 and MK1104.JPG'/></p>
 <p align='center'><img src='MK1103 and MK1104 back.JPG' alt='MK1103 and MK1104 back.JPG'/></p>
 <p>
