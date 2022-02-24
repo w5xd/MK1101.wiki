@@ -15,19 +15,17 @@ have adequate specifications for the MK-1100, but USB to Serial dongles generall
 not. </p>
 <p>Here are redesigns that resolve both those issues.</p>
 <p align='center'><img src='MK1100-MK1101-MK1102.jpg' alt='MK1100-MK1101-MK1102.jpg'/></p>
-<p align='center'>The MK1101 (back panel, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. </p>
+<p align='left'>The MK1101 (back panel, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. </p>
 <p>The MK-1103 and MK-1104 are the newest designs using SMD parts and 3D printed enclosures:</p>
 <p align='center'><img src='MK1103 and MK1104.JPG' alt='MK1103 and MK1104.JPG'/></p>
 <p align='center'><img src='MK1103 and MK1104 back.JPG' alt='MK1103 and MK1104 back.JPG'/></p>
 <p>
-These updated devices duplicate the 
-functionality of the MK-1100, plug into your PC using USB, 
-and can be built in quantity one using parts readily available in 2018. </p>
+These updated devices duplicate the functionality of the MK-1100, plug into your PC using USB, 
+and can be built in quantity one using parts readily available in 2022. </p>
 <p align='center'><img src='MK1102-front.jpg' alt='MK1102-front.jpg'/></p>
 <p align='center'><img src='MK1102-back.jpg' alt='MK1102-back.jpg'/></p>
 <p>
-With minor exceptions detailed below, they are 
-software compatible with all versions
+With minor exceptions detailed below, they are software compatible with all versions
 of WriteLog back to version 10.10, and pin-out compatible with the original MK-1100.
 The new parts are smaller, so you get a smaller footprint at your operating position.
 A complete parts list is provided <a href="#Construction-MK1101-1102">below</a>, including commercially manufactured enclosures, along
