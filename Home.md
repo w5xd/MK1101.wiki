@@ -14,68 +14,55 @@ requirement for low latency
 have adequate specifications for the MK-1100, but USB to Serial dongles generally do
 not. </p>
 <p>Here are redesigns that resolve both those issues.</p>
-<p align='center'><img src='MK1100-MK1101-MK1102.jpg' alt='MK1100-MK1101-MK1102.jpg'/></p>
-<p align='center'>The MK1101 (back panel, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. </p>
 <p>The MK-1103 and MK-1104 are the newest designs using SMD parts and 3D printed enclosures:</p>
 <p align='center'><img src='MK1103 and MK1104.JPG' alt='MK1103 and MK1104.JPG'/></p>
 <p align='center'><img src='MK1103 and MK1104 back.JPG' alt='MK1103 and MK1104 back.JPG'/></p>
-<p>
-These updated devices duplicate the 
-functionality of the MK-1100, plug into your PC using USB, 
-and can be built in quantity one using parts readily available in 2018. </p>
-<p align='center'><img src='MK1102-front.jpg' alt='MK1102-front.jpg'/></p>
-<p align='center'><img src='MK1102-back.jpg' alt='MK1102-back.jpg'/></p>
+
 <p>
 With minor exceptions detailed below, they are 
 software compatible with all versions
 of WriteLog back to version 10.10, and pin-out compatible with the original MK-1100.
 The new parts are smaller, so you get a smaller footprint at your operating position.
-A complete parts list is provided <a href="#Construction-MK1101-1102">below</a>, including commercially manufactured enclosures, along
-with drilling templates for them. Printed circuit layouts
+A complete parts list is provided <a href="#Construction-MK1101-1102">below</a>, including designs for 3D printed
+enclosures. Printed circuit layouts
 are published here in the format supported by <a href='http://expresspcb.com'>http://expresspcb.com</a>. The necessary
 firmware
-is also published <a href='/w5xd/MK1101/blob/master/MK1101.ino'>here</a>.</p>
-<p>This design has two variations that can be built. The MK-1101 has the essential features 
-for SO2R in the smallest package. The MK-1102
+is also published <a href='/w5xd/MK1101/blob/master/mk110x/MK110x.ino'>here</a>.</p>
+<p>This design has two variations that can be built. The MK-1103 has the essential features 
+for SO2R in the smallest package. The MK-1104
  adds the full implementation 
 of all features and connectors of the original MK-1100. WriteLog accesses any of the three with its
 same MK-1100 setting. The 
-features in the MK-1102 omitted from the smaller MK-1101 device are:</p>
+features in the MK-1104 omitted from the smaller MK-1103 device are:</p>
 <ul>
 <li>25 pin D LPT outputs for both Left and Right radios with TTL levels for 4-bit band decoding, L/R radio indicator, 
 CW and PTT.
 <li>Stereo audio switching for Left and Right receivers to Headphones.
 </ul>
 
-The MK-1101 and MK-1102 designs share the main printed circuit board implementing
-the features they have in common. The MK-1102 adds a second circuit board 
+The MK-1103 and MK-1104 designs share the main printed circuit board implementing
+the features they have in common. The MK-1104 adds a second circuit board 
 (called "Aux" on its silkscreen) with the LPT
-ports and headphone switching. Each design fits into a commercially
-manufactured Bud enclosure, the MK-1101 into a
-smaller model of the same series. The second board is connected to the main 
-board by 8 conductor cable using RS-485 
-signalling, and requires a 12VDC supply. This division adds yet a third 
-packaging option (not further documented here)
-to separate the two boards over
-a large distance should you design your own two enclosures. The MK-1102 design 
-detailed here fits both boards into one
+ports. The RX audio switching section needed in the MK-1104 is partitioned on the main board
+with a clearly marked series of holes to saw off to make the MK-1103 take the smallest possible footprint.
+Each design fits into a custom 3D printed
 enclosure.
 <h2>Differences from MK-1100</h2>
 While the MK-1101 and MK-1102 are highly compatible with the original MK-1100, there are a
 few design details that differ.
 <ul>
-<li>micro-USB connector to PC instead of RS-232 9 pin D.
+<li>USB-C connector to PC instead of RS-232 9 pin D.
 <li>sidetone on audio sounder instead of coupling into headphone switching.
 <li>manual speed and L/R switch on front panel instead of on remote cable.
-<li>the MK-1101 is powered through USB. MK-1102 requires 7.5-12V DC, positive on center pin. 
+<li>the MK-1103 is powered through USB. MK-1104 requires 7.5-12V DC, positive on center pin. 
 MK-1100 required external 7.5-25V DC, either polarity on center pin. The power jacks
 mate with the same connectors.
-<li>The self test built into the MK-1101 and MK-1102 requires a different
-	fixture than the MK-1100. A PCB layout for a MK-1101 and MK-1102 test fixture is published here.
-<li>The MK-1102 fits into a much smaller space than the MK-1100, and the MK-1101 is smaller still.
+<li>The self test built into the MK-1101 through MK-1104 requires a different
+	fixture than the MK-1100. A PCB layout for test fixture is published here.
+<li>The MK-1104 fits into a much smaller space than the MK-1100, and the MK-1103 is smaller still.
 </ul>
 <h2>Cabling and Operation</h2>
-The MK-1101 and MK-1102 jacks have the same pinout as the original 
+The MK-1103 and MK-1104 jacks have the same pinout as the original 
 MK-1100, and, except for substituting the micro-USB for the 9 pin D, and the
 requirement for positive polarity on the 12VDC center pin,
 the <a href="Connections">instructions for connecting the MK-1101 through MK-1104</a> are identical to the 
@@ -85,8 +72,22 @@ the <a href="Connections">instructions for connecting the MK-1101 through MK-110
 <h2 id='Construction'>Construction</h2>
 <a href="Construction-MK1101-MK1102">Parts lists and complete instructions for building both the MK-1101 and MK-1102</a>.
 <h2>Schematics</h2>
-<p><a href='/w5xd/MK1101/blob/master/pdf/Schematic-p1.pdf'>MK-1101 and MK-1102 main board</a></p>
-<p><a href='/w5xd/MK1101/blob/master/pdf/Schematic-p2.pdf'>MK-1102 aux board</a></p>
+<p><a href='/w5xd/MK1101/blob/master/mk1103/MK1104-schematic.pdf'>MK-1103 and MK-1104 main board</a></p>
+<p><a href='/w5xd/MK1101/blob/master/mk1103/MK1104-schematic-2.pdf'>MK-1104 on main board</a></p>
+<p><a href='/w5xd/MK1101/blob/master/mk1103/MK1104-schematic-3.pdf'>MK-1103 and MK-1104  main board serial port diagnostic switch.</a></p>
+<p><a href='/w5xd/MK1101/blob/master/mk1103/MK1104-schematic-aux.pdf'>MK-1104 aux board</a></p>
 <h2>Test Fixture</h2>
-If you're going to build more than one of these, this <a href="TestFixture">Test Fixture</a> 
+If you're going to build more than one of these keyers, this <a href="TestFixture">Test Fixture</a> 
 simplifies the checkout.
+
+<h2>Older devices</h2>
+<p>For reference, hare are photos of the older MK-1101 and MK-1102 designs in 
+their aluminum Bud enclosures.</p>
+<p align='center'><img src='MK1100-MK1101-MK1102.jpg' alt='MK1100-MK1101-MK1102.jpg'/></p>
+<p align='center'>The MK1101 (back panel, before application of dry transfers) front left, MK1102 (front panel) back left, and original MK1100, right. </p>
+<p>
+These updated devices duplicate the 
+functionality of the MK-1100, plug into your PC using USB, 
+and can be built in quantity one using parts readily available in 2018. </p>
+<p align='center'><img src='MK1102-front.jpg' alt='MK1102-front.jpg'/></p>
+<p align='center'><img src='MK1102-back.jpg' alt='MK1102-back.jpg'/></p>
