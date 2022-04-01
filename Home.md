@@ -1,4 +1,4 @@
-<h1>MK1101 and MK1102</h1>
+<h1>MK1101 through MK1104</h1>
 The <a href="http://writelog.com/support2/w5xd-multikeyer">W5XD Multi-Keyer model MK-1100</a> has been out of production
 for many years, but several of its features are still not obsolete. These include:
 <ul>
@@ -28,10 +28,10 @@ enclosures. Printed circuit layouts
 are published here in the format supported by <a href='http://expresspcb.com'>http://expresspcb.com</a>. The necessary
 firmware
 is also published <a href='/w5xd/MK1101/blob/master/mk110x/MK110x.ino'>here</a>.</p>
-<p>This design has two variations that can be built. The MK-1103 has the essential features 
-for SO2R in the smallest package. The MK-1104
+<p>This design has two variations: (a) the MK-1103 has the essential features 
+for SO2R in the smallest packageand (b) the MK-1104
  adds the full implementation 
-of all features and connectors of the original MK-1100. WriteLog accesses any of the three with its
+of all features and connectors of the original MK-1100. WriteLog accesses any of them with its
 same MK-1100 setting. The 
 features in the MK-1104 omitted from the smaller MK-1103 device are:</p>
 <ul>
@@ -48,15 +48,19 @@ with a clearly marked series of holes to saw off to make the MK-1103 take the sm
 Each design fits into a custom 3D printed
 enclosure.
 <h2>Differences from MK-1100</h2>
-While the MK-1101 and MK-1102 are highly compatible with the original MK-1100, there are a
+While the MK-1103 and MK-1104 are highly compatible with the original MK-1100, there are a
 few design details that differ.
 <ul>
 <li>USB-C connector to PC instead of RS-232 9 pin D.
 <li>sidetone on audio sounder instead of coupling into headphone switching.
 <li>manual speed and L/R switch on front panel instead of on remote cable.
-<li>the MK-1103 is powered through USB. MK-1104 requires 7.5-12V DC, positive on center pin. 
-MK-1100 required external 7.5-25V DC, either polarity on center pin. The power jacks
-mate with the same connectors.
+<li>
+MK-1100 required external 7.5-25V DC, either polarity on center pin. 
+<ul>
+<li>the MK-1103 is powered through USB. 
+<li>MK-1104 requires 7.5-12V DC, positive on center pin, but mates with same power
+connector as the MK-1100.
+</ul>
 <li>The self test built into the MK-1101 through MK-1104 requires a different
 	fixture than the MK-1100. A PCB layout for test fixture is published here.
 <li>The MK-1104 fits into a much smaller space than the MK-1100, and the MK-1103 is smaller still.

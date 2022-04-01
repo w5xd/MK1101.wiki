@@ -36,7 +36,7 @@ for L and R rigs. (25 pin D connectors only on the MK-1104.)</p>
 Left/Right toggle switch on the front panel. Both of these functions are operational 
 even if WriteLog is not running.</p>
 <h3>PTT Setup</h3>
-<p>The MK-1100 through MK-1104 have both left radio and right radio PTT outputs.
+<p>The MK-1100 through MK-1104 all have both left radio and right radio PTT outputs.
 The MK-1104, for each radio, has 
 a TTL level on the 25 pin LPT jack. All have optically isolated on/off outputs in mini stereo
 jacks. The TTL output and the on/off output are internally connected to each other and have
