@@ -17,10 +17,8 @@ not. </p>
 <p>The MK-1103 and MK-1104 are the newest designs using SMD parts and 3D printed enclosures:</p>
 <p align='center'><img src='MK1103 and MK1104.JPG' alt='MK1103 and MK1104.JPG'/></p>
 <p align='center'><img src='MK1103 and MK1104 back.JPG' alt='MK1103 and MK1104 back.JPG'/></p>
-
 <p>
-With minor exceptions detailed below, they are 
-software compatible with all versions
+With minor exceptions detailed below, they are software compatible with all versions
 of WriteLog back to version 10.10, and pin-out compatible with the original MK-1100.
 The new parts are smaller, so you get a smaller footprint at your operating position.
 A complete parts list is provided <a href="#Construction-MK1101-1102">below</a>, including designs for 3D printed
