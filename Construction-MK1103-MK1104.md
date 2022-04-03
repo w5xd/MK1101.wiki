@@ -11,19 +11,19 @@ This page is for the MK-1103 and MK-1104 which are housed in 3D printed enclosur
     This list is the
     complete list of parts for the MK-1104, including those in common with the MK-1103.
 </p>
-Not included in the above lists are two required cables:
+Not included in the above lists is the USB cable:
 <ol>
     <li>    USB-C to standard USB (to plug the keyer into your PC)
 </ol>
 <h2>Printed Circuits</h2>
 These two PCB layouts are for http://expresspcb.com's software.
 <p><a href='/w5xd/MK1101/blob/master/mk1103/MK1103-main.rrb'>Main board</a> for both MK-1103 and MK-1104</p>
-<p><a href='/w5xd/MK1101/blob/master/mk1103/MK1104-aux.rrb'>Aux board</a> for MK-1104</p>
+<p><a href='/w5xd/MK1101/blob/master/mk1103/MK1104-aux.rrb'>Aux board</a> only in the MK-1104</p>
 
 
 <h2>Assemble the components to the PCBs</h2>
 <p>
-    The PCBs are designed for reflow soldering in an oven. I use this home made 
+    The PCBs are designed for reflow soldering in an oven. I use this homemade 
 <a href='https://www.whizoo.com/controleo3'>reflow oven</a> that
     starts with a toaster oven.
 <ol>
@@ -31,32 +31,32 @@ These two PCB layouts are for http://expresspcb.com's software.
 <li>The aux board SMD solder paste mask is in STEP format <a href='/w5xd/MK1101/blob/master/mk1103/pcb%20step/mk1104-solder-paste.step'>here</a>.
 <li>I used a 3D printer to from <a href='http://prusa3d.com'>prusa3d</a> to print the masks using PLA filament.
 A 0.25mm nozzle makes more precise holes than the standard 0.4mm nozzle, but reflow soldering is tolerant
-of paste in the wrong place.
+of a bit of misplaced paste.
 <li>Reflow soldering is not very tolerant of too much paste. It forms bridges. Too little paste is when the 
-plated board looks clean. Even a very small amount of gray paste generally is enough, and is easier to
+plated board looks clean. Even a very small amount of gray paste generally is enough, and it is easier to
 touch up if it fails to connect than it is to remove a bridge. The first thing to do to try to remove
 a bridge is to press a desoldering wick of copper braid against the pins and heat with an iron on the
 braid and not on the pins; often the bridge will simply flow into the wick.
 <li>The STEP models above are generally not what the 3D printer slicer wants: an STL mesh file. The
 conversion is easily done with this free software: <a href='http://FreeCAD.org'>FreeCAD</a>.
 <li>When building an MK-1103, which means you are going to saw the PCB down to size, be aware the mask above
-fits only the full size board. Its easiest, therefore, to reflow solder first and then cut the board.
+fits only the full size board. Its easiest, therefore, to reflow solder first and cut the board afterward.
 <li> Cut the board down for the MK-1103
 <p align='center'><img alt='mk1103-board-cutting-instructions.png' width='75%' height='75%'
 src='/w5xd/MK1101/blob/master/mk1103/mk1103-board-cutting-instructions.png'/></p>
 <li>The through-hole components are installed after the reflow soldering is done. Some of them are installed
 bottom side.
-<li>Do NOT solder a component on the wrong side of the board because its essentially impossible to remove
+<li>Do NOT solder a component on the wrong side of the board. Its essentially impossible to remove
 such a component, and you will have to discard the partially assembled PCB and start over.
-<li>ONLY these components are BOTTOM SIDE:
+<li><b>Only</b> these components are BOTTOM SIDE:
 <ul> 
 <li>CW-L jack
 <li>CW-R jack
 <li>RX-L jack
 <li>RX-R jack
-<li>Adafruit FT232H breakout--solder with 0.100" headers, and with no socket.
+<li>Adafruit FT232H breakout--soldered with 0.100" headers.
 </ul>
-<li>The Arduino Pro Mini solders top side, also on 0.100" headers, and with no socket.
+<li>The Arduino Pro Mini solders top side, also on 0.100" headers.
 </ol>
 </p>
 <h3>The Breakout boards</h3>
@@ -69,9 +69,9 @@ the surface mount parts to connectors that humans can solder by hand.
 </p>
 <ol>
     <li>
-    Cut all the necessary headers, which are the male versions, to the proper number of pins.
+    Cut all the necessary headers to the proper number of pins.
     <li>
-    On the back side of the PCB (which is top for the FT232, and bottom for the Arduino),
+    On the back side of the PCB with respect to the break out,
  solder ONLY two diagonally opposing corner pins.
     <li>
     Flip to the front side of the PCB while holding the breakout board
